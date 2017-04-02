@@ -1,19 +1,19 @@
 # API File and Image Uploads
 
-This guide gives code examples on how to set up an API for File and Image transfers to your KeystoneJS installation. It also shows how to set up the server for
+This guide gives code examples on how to set up an API for File and Image transfers to your PYXIS CMS installation. It also shows how to set up the server for
 local file and image hosting. These examples contain the same code used by [ConnextCMS](http://connextcms.com).
 
 ## Setup
-This guide assumes that you have a working version of [KeystoneJS](https://github.com/keystonejs/keystone). All file path references
+This guide assumes that you have a working version of [PYXIS CMS](https://github.com/keystonejs/keystone). All file path references
 assume that you are working from the same directory as the `keystone.js` file.
 
 # Creating Models
-This guide does not treat images differently than generic files, since they are all files to KeystoneJS. The difference is how you use them
-on the front end once you retrieve the file url from the server. With a little modification of the code below, you can create a different file model 
-called 'images.js' along with a corresponding API and send 'images' to their own directory. 
+This guide does not treat images differently than generic files, since they are all files to PYXIS CMS. The difference is how you use them
+on the front end once you retrieve the file url from the server. With a little modification of the code below, you can create a different file model
+called 'images.js' along with a corresponding API and send 'images' to their own directory.
 
 
-At any rate, below is an example model that leverages the `Types.File` introduced in KeystoneJS v4.0 Beta. This code should be copied into 
+At any rate, below is an example model that leverages the `Types.File` introduced in PYXIS CMS v4.0 Beta. This code should be copied into
 the file `models/FileUpload.js`.
 
 ```javascript
@@ -38,7 +38,7 @@ var myStorage = new keystone.Storage({
 
 FileUpload.add({
   name: { type: Types.Key, index: true},
-  file: { 
+  file: {
     type: Types.File,
     storage: myStorage
 	},
@@ -51,7 +51,7 @@ FileUpload.add({
   children: { type: String },
   url: {type: String},
   fileType: {type: String}
-        
+
 });
 
 
@@ -59,11 +59,11 @@ FileUpload.defaultColumns = 'name';
 FileUpload.register();
 ```
 
-A lot of the additional fields like `alt1`, or `category` are metadata and may be unnessessary for your purposes. I put them in the model as suggestions. 
+A lot of the additional fields like `alt1`, or `category` are metadata and may be unnessessary for your purposes. I put them in the model as suggestions.
 Feel free to take them out, and it won't hurt anything if you leave them in
 
-# Opening an API in KeystoneJS
-Now we are going to create an API that can be used to upload and download files to KeystoneJS. This is a two step process. The first step is add a few lines
+# Opening an API in PYXIS CMS
+Now we are going to create an API that can be used to upload and download files to PYXIS CMS. This is a two step process. The first step is add a few lines
 of code to the `routes/index.js` file:
 
 ```javascript
@@ -198,20 +198,20 @@ exports.remove = function(req, res) {
   FileData.model.findById(req.params.id).exec(function (err, item) {
 
     if (err) return res.apiError('database error', err);
-    
+
     if (!item) return res.apiError('not found');
 
       item.remove(function (err) {
 
         if (err) return res.apiError('database error', err);
-        
+
         //Delete the file
-        exec('rm public/uploads/files/'+fileId+'.*', function(err, stdout, stderr) { 
-          if (err) { 
-              console.log('child process exited with error code ' + err.code); 
-              return; 
-          } 
-          console.log(stdout); 
+        exec('rm public/uploads/files/'+fileId+'.*', function(err, stdout, stderr) {
+          if (err) {
+              console.log('child process exited with error code ' + err.code);
+              return;
+          }
+          console.log(stdout);
         });
 
         return res.apiResponse({
@@ -226,9 +226,9 @@ exports.remove = function(req, res) {
 Finally, you'll want to create the `public/uploads/files` directory. This is where files will be end up when uploaded via the API.
 
 # Upload a file
-That's it! Your new API is ready to use. Drop the following code into `public/fileAPITest.html`, start KeystoneJS, and open the
-test file in your web browser. If KeystoneJS is already running you'll need to kill the process and restart it. If KeystoneJS
-won't start after you create the new API files, go back and check your code. 
+That's it! Your new API is ready to use. Drop the following code into `public/fileAPITest.html`, start PYXIS CMS, and open the
+test file in your web browser. If PYXIS CMS is already running you'll need to kill the process and restart it. If PYXIS CMS
+won't start after you create the new API files, go back and check your code.
 
 ```html
 <!DOCTYPE html>
@@ -260,14 +260,14 @@ won't start after you create the new API files, go back and check your code.
     <ul id="file_list">
     </ul>
   </div>
-  
+
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
 	<script type="text/javascript">
 		$(document).ready(function() {
 			//debugger;
-      
+
 		});
-    
+
     function uploadFile() {
       //debugger;
 
@@ -276,7 +276,7 @@ won't start after you create the new API files, go back and check your code.
       //Error handling
       if(selectedFile == undefined)
         alert('You did not select a file!');
-		
+
       //Create the FormData data object and append the file to it.
       var newFile = new FormData();
       newFile.append('file_upload', selectedFile); //This is the raw file that was selected
@@ -289,12 +289,12 @@ won't start after you create the new API files, go back and check your code.
         contentType: false,
         processData: false,
         type: 'POST',
-        
+
         //This function is executed when the file uploads successfully.
         success: function(data){
           //Dev Note: KeystoneAPI only allows file and image uploads with the file itself. Any extra metadata will have to
           //be uploaded/updated with a second call.
-          
+
           //debugger;
           console.log('File upload succeeded! ID: ' + data.file_upload._id);
 
@@ -303,22 +303,22 @@ won't start after you create the new API files, go back and check your code.
           data.file_upload.url = '/uploads/files/'+data.file_upload.file.filename;
           data.file_upload.fileType = data.file_upload.file.mimetype;
           data.file_upload.createdTimeStamp = new Date();
-          
+
           //Update the file with the information above.
           $.get('/api/fileupload/'+data.file_upload._id+'/update', data.file_upload, function(data) {
             //debugger;
-            
+
             console.log('File information updated.');
-            
+
             //Add the uploaded file to the uploaded file list.
             $('#file_list').append('<li><a href="'+data.collection.url+'" download>'+data.collection.name+'</a></li>');
-            
+
           })
-          
+
           //If the metadata update fails:
           .fail(function(data) {
             debugger;
-			
+
             console.error('The file metadata was not updated. Here is the error message from the server:');
             console.error('Server status: '+err.status);
             console.error('Server message: '+err.statusText);
@@ -326,11 +326,11 @@ won't start after you create the new API files, go back and check your code.
             alert('Failed to connect to the server while trying to update file metadata!');
           });
         },
-        
+
         //This error function is called if the POST fails for submitting the file itself.
         error: function(err) {
           //debugger;
-		  
+
           console.error('The file was not uploaded to the server. Here is the error message from the server:');
           console.error('Server status: '+err.status);
           console.error('Server message: '+err.statusText);
@@ -341,7 +341,7 @@ won't start after you create the new API files, go back and check your code.
 
       //Execute the AJAX call.
       jQuery.ajax(opts);
-      
+
     }
 	</script>
 </body>
@@ -358,9 +358,9 @@ It's irritating to make two server calls instead of one, but right now that's th
 to download the file instead of trying to open it. You can use the example code above to figure out how to generate your own download URL for uploaded files.
 
 # README
-This guide was written by [Chris Troutner](http://christroutner.com). It was originally inspired by [this gist by Jed Watson](https://gist.github.com/JedWatson/9741171#file-routes-index-js-L24) and 
+This guide was written by [Chris Troutner](http://christroutner.com). It was originally inspired by [this gist by Jed Watson](https://gist.github.com/JedWatson/9741171#file-routes-index-js-L24) and
 [this tutorial](http://christroutner.com/blog/post/front-end-widgets-part-1-creating-the-db-model) on my own blog. The technique displayed
-here is the same used in the [ConnextCMS](http://connextcms.com) software. ConnextCMS is a front end extension for KeystoneJS that mimicks the
+here is the same used in the [ConnextCMS](http://connextcms.com) software. ConnextCMS is a front end extension for PYXIS CMS that mimicks the
 WordPress user interface.
 
-The latest version of this file can be found in the [christroutner/keystone-guides repository](https://github.com/christroutner/keystone-guides). 
+The latest version of this file can be found in the [christroutner/keystone-guides repository](https://github.com/christroutner/keystone-guides).

@@ -103,7 +103,7 @@ new Email('test-email.pug', {
 		name: 'Your Site',
 		email: 'hello@yoursite.com',
 	},
-	subject: 'Your first KeystoneJS email',
+	subject: 'Your first PYXIS CMS email',
 });
 ```
 
@@ -123,7 +123,7 @@ new Email('test-email.pug', {
 		name: 'Your Site',
 		email: 'hello@yoursite.com',
 	},
-	subject: 'Your first KeystoneJS email',
+	subject: 'Your first PYXIS CMS email',
 }, function (err, result) {
 	if (err) {
 		console.error('🤕 Mailgun test failed with error:\n', err);

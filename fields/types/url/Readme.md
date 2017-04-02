@@ -20,7 +20,7 @@ Defaults to `removeProtocolPrefix`. Strips any protocol from the value using the
 You can override the default formatter by providing a method as the `format` option on the field, or disable it by setting the format option to `false`.
 
 ```js
-  item.url = "http://keystonejs.com";
+  item.url = "http://pyxis.media";
   item._.url.format(); // "keystonejs.com"
 ```
 

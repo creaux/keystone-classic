@@ -6,8 +6,8 @@
 import React from 'react';
 
 const Brand = function (props) {
-	// Default to the KeystoneJS logo
-	let logo = { src: `${Keystone.adminPath}/images/logo.png`, width: 205, height: 68 };
+	// Default to the PYXIS CMS logo
+	let logo = { src: `${Keystone.adminPath}/images/logo.png`, width: 205 };
 	if (props.logo) {
 		// If the logo is set to a string, it's a direct link
 		logo = typeof props.logo === 'string' ? { src: props.logo } : props.logo;

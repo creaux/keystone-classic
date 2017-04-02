@@ -43,16 +43,16 @@ function checkKeystoneReady (done) {
 		times: 10,
 		interval: 3000
 	}, function(done, result) {
-		console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: checking if KeystoneJS ready for request');
+		console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: checking if PYXIS CMS ready for request');
 		request
 			.get('http://' + keystone.get('host') + ':' + keystone.get('port') + '/keystone')
 			.end(done);
 	}, function (err, result) {
 		if (!err) {
-			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: KeystoneJS Ready!');
+			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: PYXIS CMS Ready!');
 			done();
 		} else {
-			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: KeystoneJS does not appear ready!');
+			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: PYXIS CMS does not appear ready!');
 			done(err);
 		}
 	})
@@ -67,7 +67,7 @@ function runE2E (options, done) {
 
 // Function that starts keystone
 function runKeystone(cb) {
-	console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: starting KeystoneJS...');
+	console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: starting PYXIS CMS...');
 
 // initialize keystone
 	keystone.init({
@@ -148,10 +148,10 @@ function runKeystone(cb) {
 
 	keystone.start({
 		onMount: function () {
-			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: KeystoneJS mounted Successfuly');
+			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: PYXIS CMS mounted Successfuly');
 		},
 		onStart: function() {
-			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: KeystoneJS Started Successfully');
+			console.log([moment().format('HH:mm:ss:SSS')] + ' e2e: PYXIS CMS Started Successfully');
 			cb();
 		},
 	});

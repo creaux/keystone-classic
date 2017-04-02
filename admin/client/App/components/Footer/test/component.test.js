@@ -16,11 +16,11 @@ describe('<Footer />', () => {
 	});
 
 	// TODO FIX THIS, possibly a test problem
-	it.skip('should render a link to KeystoneJS', () => {
+	it.skip('should render a link to PYXIS CMS', () => {
 		const component = shallow(
 			<Footer />
 		);
-		demand(component.find('a[href="http://keystonejs.com"]').length).eql(1);
+		demand(component.find('a[href="http://pyxis.media"]').length).eql(1);
 	});
 
 	describe('this.props', () => {
@@ -55,7 +55,7 @@ describe('<Footer />', () => {
 			demand(component.contains(appversion)).true();
 		});
 
-		it('should render the KeystoneJS version', () => {
+		it('should render the PYXIS CMS version', () => {
 			const version = '1.0';
 			const component = shallow(
 				<Footer

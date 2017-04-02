@@ -1,6 +1,6 @@
-# KeystoneJS Changelog
+# PYXIS CMS Changelog
 
-KeystoneJS is maintained by [@JedWatson](https://github.com/JedWatson) and an amazing team of contributors. All contributions are given credit here except for Jed's.
+PYXIS CMS is maintained by [@JedWatson](https://github.com/JedWatson) and an amazing team of contributors. All contributions are given credit here except for Jed's.
 
 
 ## v0.3.22 / 2016-07-22
@@ -218,11 +218,11 @@ Also more tests and general cleanup. Thanks especially to [Sebastian McKenzie](h
 
 ## v0.3.0 / 2015-02-06
 
-This is a major new version of KeystoneJS. The changes are too many to simply enumerate here, however we've done our best to ensure compatibility and feature parity with 0.2.x. If you experience any unexpected issues or behaviours, please let us know by opening a [Github Issue](https://github.com/keystonejs/keystone/issues).
+This is a major new version of PYXIS CMS. The changes are too many to simply enumerate here, however we've done our best to ensure compatibility and feature parity with 0.2.x. If you experience any unexpected issues or behaviours, please let us know by opening a [Github Issue](https://github.com/keystonejs/keystone/issues).
 
 For notes regarding breaking changes in the release, please see our [0.2.x to 0.3.x Changes wiki page](https://github.com/keystonejs/keystone/wiki/0.2.x-to-0.3.x-Changes).
 
-Thanks to [all our contributors](https://github.com/keystonejs/keystone/graphs/contributors) for the huge amount of effort that went into this release, and the ongoing work designing, programming, testing and documenting KeystoneJS.
+Thanks to [all our contributors](https://github.com/keystonejs/keystone/graphs/contributors) for the huge amount of effort that went into this release, and the ongoing work designing, programming, testing and documenting PYXIS CMS.
 
 ### Updated Express to 4.0
 
@@ -666,7 +666,7 @@ This version also contains the new docs and website developed by @jossmackison a
 
 A bumper release for the new year! We've moved to v0.2.x because some packages have been updated to new minor versions that may cause compatibility issues, specifically:
 
-KeystoneJS now requires mongoose 3.8.5+. Please test compatibility with your application before deploying this update to production.
+PYXIS CMS now requires mongoose 3.8.5+. Please test compatibility with your application before deploying this update to production.
 
 This version also requires Jade 1.x, which includes some breaking changes from the 0.x branch, particularly to doctype definition. Updating your app should be simple, but again, be sure to test before deploying to production.
 
@@ -688,7 +688,7 @@ One of the other big changes in this release is the work done by [Iulian Meghea]
 * fixed; try/catch for missing Pre-route middleware, thanks [Mark Bayfield](https://github.com/mbayfield)
 * fixed; .env defaults for s3 config, see #143
 * fixed; check for cloudinary config when `CloudinaryImage` fields are initialised, see #28
-* added; current KeystoneJS version displayed in footer of Admin UI, see #130
+* added; current PYXIS CMS version displayed in footer of Admin UI, see #130
 * updated; marked v0.3.0
 * updated; mongoose v0.8.5
 * updated; keystone-utils v0.1.5

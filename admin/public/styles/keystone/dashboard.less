@@ -129,17 +129,18 @@
 }
 .dashboard-group__list-inner:hover >
 .dashboard-group__list-tile {
-	box-shadow: 0 2px 3px rgba(0, 0, 0, 0.075), 0 0 0 1px fade(@link-color, 50%);
+	box-shadow: 0 2px 3px rgba(0, 0, 0, 0.075), 0 0 0 1px fade(@gray-light, 50%);
 	color: @gray-light;
 	outline: none;
 	text-decoration: none;
+  	border-color: @gray-light;
 }
 
 .dashboard-group__list-label {
 	.transition( border-color 80ms linear );
 	.u-text-truncate();
 	border-bottom: 1px solid transparent;
-	color: @link-color;
+	color: @gray-darker;
 	display: inline-block;
 	font-size: 1.25em;
 	font-weight: 500;
@@ -155,7 +156,8 @@
 
 .dashboard-group__list-inner:hover >
 .dashboard-group__list-create {
-	background-color: darken(@gray-lighter, 6%);
+	background-color: darken(@gray-darker, 6%);
+  	color: white;
 }
 .dashboard-group__list-inner:active >
 .dashboard-group__list-create {
@@ -172,7 +174,7 @@
 	.transition( background-color 80ms linear );
 	background-color: @gray-lighter;
 	border-radius: @border-radius-base;
-	color: white;
+	color: @gray-darker;
 	position: absolute;
 	right: 25px;
 	top: 15px;

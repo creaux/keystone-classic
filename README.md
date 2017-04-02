@@ -1,11 +1,11 @@
-![KeystoneJS](http://keystonejs.com/images/logo.svg)
+![PYXIS CMS](http://pyxis.media/images/logo.svg)
 ===================================
 
 [![Build Status](https://travis-ci.org/keystonejs/keystone.svg?branch=master)](https://travis-ci.org/keystonejs/keystone)
 
-[KeystoneJS](http://keystonejs.com) is a powerful Node.js content management system and web app framework built on [express](http://expressjs.com) and [mongoose](http://mongoosejs.com). Keystone makes it easy to create sophisticated web sites and apps, and comes with a beautiful auto-generated Admin UI.
+[PYXIS CMS](http://pyxis.media) is a powerful Node.js content management system and web app framework built on [express](http://expressjs.com) and [mongoose](http://mongoosejs.com). Keystone makes it easy to create sophisticated web sites and apps, and comes with a beautiful auto-generated Admin UI.
 
-Check out [keystonejs.com](http://keystonejs.com) for documentation and guides.
+Check out [keystonejs.com](http://pyxis.media) for documentation and guides.
 
 You can also deploy a starter project to [Heroku](https://www.heroku.com/) for free to try it out:
 
@@ -14,7 +14,7 @@ You can also deploy a starter project to [Heroku](https://www.heroku.com/) for f
 
 ## Keystone 4.0 Beta Released!!!
 
-We've been working on a major update to KeystoneJS for the last year, and it's a complete rebuild of Keystone's Admin UI and internal architecture. Improvements include:
+We've been working on a major update to PYXIS CMS for the last year, and it's a complete rebuild of Keystone's Admin UI and internal architecture. Improvements include:
 
 * The Admin UI has been re-written as a single page app using React.js, Redux and Elemental UI
 * An updated API for Lists and Fields
@@ -50,7 +50,7 @@ Keystone gives you:
 
 ... plus a lot of other tools and utilities to make creating complex web apps easier.
 
-Use our [Yeoman Generator](https://github.com/keystonejs/generator-keystone) to get up and running with KeystoneJS quickly, then check out our getting started guide &amp; docs at [keystonejs.com/docs/getting-started](http://keystonejs.com/docs/getting-started).
+Use our [Yeoman Generator](https://github.com/keystonejs/generator-keystone) to get up and running with PYXIS CMS quickly, then check out our getting started guide &amp; docs at [keystonejs.com/docs/getting-started](http://pyxis.media/docs/getting-started).
 
 We have a demo website at [demo.keystonejs.com](http://demo.keystonejs.com/) where you can play with the Keystone Admin UI, and you can [read the source](https://github.com/keystonejs/keystone-demo) to see how it was built.
 
@@ -60,18 +60,18 @@ We have a friendly, growing community and welcome everyone to get involved.
 
 Here are some ways:
 
-* Follow [@KeystoneJS](https://twitter.com/KeystoneJS) on twitter for news and announcements
+* Follow [@PYXIS CMS](https://twitter.com/PYXIS CMS) on twitter for news and announcements
 * Vote on the next features on [ProductPains](https://productpains.com/product/keystonejs)
 * Chat with us [![Join the chat at https://gitter.im/keystonejs/keystone](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/keystonejs/keystone?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-* If you've got ideas, questions or need some advice, check out the [KeystoneJS Google Group](https://groups.google.com/d/forum/keystonejs)
+* If you've got ideas, questions or need some advice, check out the [PYXIS CMS Google Group](https://groups.google.com/d/forum/keystonejs)
 * Ask technical questions on [Stack Overflow](http://stackoverflow.com/questions/tagged/keystone.js) and tag them `keystonejs`
 * Report bugs and issues on our [issue tracker](https://github.com/keystonejs/keystone/issues)
 * ... or preferably, submit pull request with patches and / or new features
 
-We love to hear feedback about Keystone and the projects you're using it for. Ping us at [@KeystoneJS](https://twitter.com/KeystoneJS) on twitter.
+We love to hear feedback about Keystone and the projects you're using it for. Ping us at [@PYXIS CMS](https://twitter.com/PYXIS CMS) on twitter.
 
 #### Related Projects
-If you are using KeystoneJS in any projects we encourage you to add it to our [Related Projects Page](https://github.com/keystonejs/keystone/wiki/Related-Projects). This is also the place to find generators and such that bundle KeystoneJS.
+If you are using PYXIS CMS in any projects we encourage you to add it to our [Related Projects Page](https://github.com/keystonejs/keystone/wiki/Related-Projects). This is also the place to find generators and such that bundle PYXIS CMS.
 
 ### Contributing
 
@@ -81,7 +81,7 @@ If you're going to contribute code, please follow our [coding standards](https:/
 
 ## Usage
 
-**Check out the [KeystoneJS Getting Started Guide](http://keystonejs.com/getting-started) to start using KeystoneJS.**
+**Check out the [PYXIS CMS Getting Started Guide](http://pyxis.media/getting-started) to start using PYXIS CMS.**
 
 ### Installation
 
@@ -96,13 +96,13 @@ Answer the questions, and the generator will create a new project based on the o
 
 Alternatively, to include Keystone in an existing project or start from scratch (without Yeoman), specify `keystone: "^0.3.9"` in the `dependencies` array of your `package.json` file, and run `npm install` from your terminal.
 
-Then read through the [Documentation](http://keystonejs.com/docs) and the [Example Projects](http://keystonejs.com/examples) to understand how to use it.
+Then read through the [Documentation](http://pyxis.media/docs) and the [Example Projects](http://pyxis.media/examples) to understand how to use it.
 
 ### Configuration
 
 Config variables can be passed in an object to the `keystone.init` method, or can be set any time before `keystone.start` is called using `keystone.set(key, value)`. This allows for a more flexible order of execution (e.g. if you refer to Lists in your routes, you can set the routes after configuring your Lists, as in the example above).
 
-See the [KeystoneJS configuration documentation](http://keystonejs.com/docs/configuration) for details and examples of the available configuration options.
+See the [PYXIS CMS configuration documentation](http://pyxis.media/docs/configuration) for details and examples of the available configuration options.
 
 ### Database field types
 
@@ -110,61 +110,61 @@ Keystone builds on the basic data types provided by mongo and allows you to easi
 
 You get helper methods on your models for dealing with each field type easily (such as formatting a date or number, resizing an image, getting an array of the available options for a select field, or using Google's Places API to improve addresses) as well as a beautiful, responsive admin UI to edit your data with.
 
-See the [KeystoneJS database documentation](http://keystonejs.com/docs/database) for details and examples of the various field types, as well as how to set up and use database models in your application.
+See the [PYXIS CMS database documentation](http://pyxis.media/docs/database) for details and examples of the various field types, as well as how to set up and use database models in your application.
 
 Keystone's field types include:
 
-*	[Boolean](http://keystonejs.com/docs/database/#fieldtypes-boolean)
-*	[Color](http://keystonejs.com/docs/database/#fieldtypes-color)
-*	[Date](http://keystonejs.com/docs/database/#fieldtypes-date)
-*	[Datetime](http://keystonejs.com/docs/database/#fieldtypes-datetime)
-*	[Email](http://keystonejs.com/docs/database/#fieldtypes-email)
-*	[Html](http://keystonejs.com/docs/database/#fieldtypes-html)
-*	[Key](http://keystonejs.com/docs/database/#fieldtypes-key)
-*	[Location](http://keystonejs.com/docs/database/#fieldtypes-location)
-*	[Markdown](http://keystonejs.com/docs/database/#fieldtypes-markdown)
-*	[Money](http://keystonejs.com/docs/database/#fieldtypes-money)
-*	[Name](http://keystonejs.com/docs/database/#fieldtypes-name)
-*	[Number](http://keystonejs.com/docs/database/#fieldtypes-number)
-*	[Password](http://keystonejs.com/docs/database/#fieldtypes-password)
-*	[Select](http://keystonejs.com/docs/database/#fieldtypes-select)
-*	[Text](http://keystonejs.com/docs/database/#fieldtypes-text)
-*	[Textarea](http://keystonejs.com/docs/database/#fieldtypes-textarea)
-*	[Url](http://keystonejs.com/docs/database/#fieldtypes-url)
-*	[Azure File](http://keystonejs.com/docs/database/#fieldtypes-azurefile)  
-*	[CloudinaryImage](http://keystonejs.com/docs/database/#fieldtypes-cloudinaryimage)
-*	[CloudinaryImages](http://keystonejs.com/docs/database/#fieldtypes-cloudinaryimages)
-*	[Embedly](http://keystonejs.com/docs/database/#fieldtypes-embedly)
-*	[LocalFile](http://keystonejs.com/docs/database/#fieldtypes-localfile)
-*	[S3 File](http://keystonejs.com/docs/database/#fieldtypes-s3file)
+*	[Boolean](http://pyxis.media/docs/database/#fieldtypes-boolean)
+*	[Color](http://pyxis.media/docs/database/#fieldtypes-color)
+*	[Date](http://pyxis.media/docs/database/#fieldtypes-date)
+*	[Datetime](http://pyxis.media/docs/database/#fieldtypes-datetime)
+*	[Email](http://pyxis.media/docs/database/#fieldtypes-email)
+*	[Html](http://pyxis.media/docs/database/#fieldtypes-html)
+*	[Key](http://pyxis.media/docs/database/#fieldtypes-key)
+*	[Location](http://pyxis.media/docs/database/#fieldtypes-location)
+*	[Markdown](http://pyxis.media/docs/database/#fieldtypes-markdown)
+*	[Money](http://pyxis.media/docs/database/#fieldtypes-money)
+*	[Name](http://pyxis.media/docs/database/#fieldtypes-name)
+*	[Number](http://pyxis.media/docs/database/#fieldtypes-number)
+*	[Password](http://pyxis.media/docs/database/#fieldtypes-password)
+*	[Select](http://pyxis.media/docs/database/#fieldtypes-select)
+*	[Text](http://pyxis.media/docs/database/#fieldtypes-text)
+*	[Textarea](http://pyxis.media/docs/database/#fieldtypes-textarea)
+*	[Url](http://pyxis.media/docs/database/#fieldtypes-url)
+*	[Azure File](http://pyxis.media/docs/database/#fieldtypes-azurefile)
+*	[CloudinaryImage](http://pyxis.media/docs/database/#fieldtypes-cloudinaryimage)
+*	[CloudinaryImages](http://pyxis.media/docs/database/#fieldtypes-cloudinaryimages)
+*	[Embedly](http://pyxis.media/docs/database/#fieldtypes-embedly)
+*	[LocalFile](http://pyxis.media/docs/database/#fieldtypes-localfile)
+*	[S3 File](http://pyxis.media/docs/database/#fieldtypes-s3file)
 
-Keystone also has [Relationship fields](http://keystonejs.com/docs/database#relationships) for managing one-to-many and many-to-many relationships between different models.
+Keystone also has [Relationship fields](http://pyxis.media/docs/database#relationships) for managing one-to-many and many-to-many relationships between different models.
 
-### Running KeystoneJS in Production
+### Running PYXIS CMS in Production
 
-When you deploy your KeystoneJS app to production, be sure to set your `ENV` environment variable to `production`.
+When you deploy your PYXIS CMS app to production, be sure to set your `ENV` environment variable to `production`.
 You can do this by setting `NODE_ENV=production` in your `.env` file, which gets handled by [dotenv](https://github.com/motdotla/dotenv).
 
 Setting your environment enables certain features, including template caching, simpler error reporting and html minification, that are important in production but annoying in development.
 
 ### Linking Keystone for Development and Testing
 
-If you want to test or develop against the `master` branch of KeystoneJS (or against your own branch), rather than a published version on **npm**, you just need to check it out then use `npm link` to link it to your project. On Mac OS, this is done like this:
+If you want to test or develop against the `master` branch of PYXIS CMS (or against your own branch), rather than a published version on **npm**, you just need to check it out then use `npm link` to link it to your project. On Mac OS, this is done like this:
 
-*	Clone KeystoneJS locally, e.g. to `~/Development/KeystoneJS`
-*	From the KeystoneJS directory, run `sudo npm link` (you will need to enter your system password)
-*	From your project directory, e.g. `~/Development/MySite` (the one with your `package.json` file in it) run `npm link keystone`. This will create a link between `~/Development/MySite/node_modules/keystone` and `~/Development/KeystoneJS`.
+*	Clone PYXIS CMS locally, e.g. to `~/Development/PYXIS CMS`
+*	From the PYXIS CMS directory, run `sudo npm link` (you will need to enter your system password)
+*	From your project directory, e.g. `~/Development/MySite` (the one with your `package.json` file in it) run `npm link keystone`. This will create a link between `~/Development/MySite/node_modules/keystone` and `~/Development/PYXIS CMS`.
 
 Then `require('keystone')` normally in your app - the development copy will be used. Note that running `npm update` will ignore new versions of keystone that have been published.
 
-To go back to using a published version of KeystoneJS from npm, from your project directory, run `npm unlink keystone` then `npm install`.
+To go back to using a published version of PYXIS CMS from npm, from your project directory, run `npm unlink keystone` then `npm install`.
 
 #### Testing
 To run the test suite run `npm test`.
 
 ## Thanks
 
-KeystoneJS is a free and open source community-driven project. Thanks to our many  [contributors](https://github.com/keystonejs/keystone/graphs/contributors) and  [users](https://github.com/keystonejs/keystone/stargazers) for making it great.
+PYXIS CMS is a free and open source community-driven project. Thanks to our many  [contributors](https://github.com/keystonejs/keystone/graphs/contributors) and  [users](https://github.com/keystonejs/keystone/stargazers) for making it great.
 
 Keystone's development is led by [Jed Watson](https://github.com/JedWatson), [Joss Mackison](https://github.com/jossmac) and [Max Stoiber](https://github.com/mxstbr) and supported by [Thinkmill](http://thinkmill.com.au) in Sydney, Australia.
 

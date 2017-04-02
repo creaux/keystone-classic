@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in KeystoneJS. It's a project we're excited to be
+Thanks for your interest in PYXIS CMS. It's a project we're excited to be
 working on, and we welcome all forms of contribution - from issue reports,
 to PRs and documentation / write-ups.
 

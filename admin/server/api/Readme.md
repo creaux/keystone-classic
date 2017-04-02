@@ -18,7 +18,7 @@ All POST API endpoints are protected with CSRF. If the CSRF check fails, `403` w
 
 # Session API
 
-Manages creating, destroying and validating KeystoneJS sessions (specifically, logged in users)
+Manages creating, destroying and validating PYXIS CMS sessions (specifically, logged in users)
 
 ## Get
 

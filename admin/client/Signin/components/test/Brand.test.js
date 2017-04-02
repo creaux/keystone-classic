@@ -10,7 +10,7 @@ describe('<Brand />', () => {
 		};
 	});
 
-	it('should render the KeystoneJS logo by default', () => {
+	it('should render the PYXIS CMS logo by default', () => {
 		const component = shallow(<Brand />);
 		demand(component.find('img').prop('src')).eql('/images/logo.png');
 		demand(component.find('img').prop('width')).eql(205);
