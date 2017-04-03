@@ -80,7 +80,7 @@ function runKeystone(cb) {
 		'mongo': mongoUri,
 
 		'static': 'frontend',
-		'favicon': 'adminuiCustom/favicon.ico',
+		'favicon': 'adminuiCustom/favicon.png',
 		'less': 'frontend',
 		'views': 'frontend',
 		'view engine': 'jade',
